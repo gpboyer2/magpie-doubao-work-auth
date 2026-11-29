@@ -99,7 +99,7 @@ export default async function DoubaoPodPlugin(input = {}) {
     auth: {
       provider: PROVIDER,
       icon,
-      maxConcurrency: 1,
+      maxConcurrency: 5,
 
       // 浏览器登录和从客户端读取依赖 lib/cdp.mjs、lib/desktop.mjs 里的
       // 浏览器 / 客户端路径，那些只覆盖 Windows 和 macOS。Linux 上留着这两个选项
